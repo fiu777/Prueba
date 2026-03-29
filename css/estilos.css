@@ -1,0 +1,328 @@
+html, body, header, nav, main, section, div, h1, h2, p, footer, a, img {
+    margin: 0;
+    padding: 0;
+    font-family: Calibri, Arial;
+}
+
+nav {
+    float: right;
+    margin-top: 10px;
+}
+
+nav a {
+    font-size: 20px;
+    text-decoration: none; 
+    color: #555555;        
+    font-weight: bold;
+    padding: 10px 15px;
+}
+
+nav a:hover {
+    color: #000000;
+    background-color: #ffffff;
+    text-decoration: underline;
+}
+
+
+.caja_uno{
+    
+    
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.logo{
+    width: 150px;
+    height: 120px;
+    font-weight: normal;
+    display: inline-block;
+    vertical-align: middle;
+    
+    text-align: center;
+}
+
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+
+.caja_uno h1{
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 30px;
+    font-size: 30px;
+}
+
+nav{
+    float: right;
+    margin-top: 20px;
+}
+
+nav a{
+    font-size: 22px;
+    text-decoration: underline;
+    color: #7caac9;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+nav a:hover{
+    color: black;
+}
+
+
+
+
+.caja_dos{
+    background-color: #ffffff;
+    
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.imagen_principal{
+    width: 100%;
+    height: 260px;
+   
+}
+
+
+
+
+.informacion_empresa{
+    width: 220px;
+    height: 220px;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 50px;
+    margin-right: 40px;
+}
+
+.imagen_estudiante{
+    width: 100%;
+    height: 100%;
+    display: block;
+    
+}
+
+.datos_empresa{
+    width: 60%;
+    min-height: 220px;
+    display: inline-block;
+    vertical-align: top;
+    padding-top: 10px;
+}
+
+.datos_empresa p{
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.caja_tres{
+    background-color: #ffffff;
+    
+    padding: 35px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.imagen_botilleria{
+    width: 100%;
+    height: 500px;
+   
+}
+
+.caja_galeria{
+    border: 3px solid black;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;       
+    justify-content: space-around;
+    gap: 20px;            
+    margin-bottom: 40px;
+}
+
+.producto{
+    border: 3px solid black;
+    width: 28%;           
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.imagen_producto{
+    border: 3px solid black;
+    height: 200px;        
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+    overflow: hidden;    
+    background-color: white;
+}
+
+.imagen_producto{
+    
+    max-width: 100%;      
+    max-height: 100%;     
+    object-fit: contain;
+}
+
+.cantidad{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.input_cantidad{
+    width: 50px;
+    border: 3px solid black;
+    padding: 5px;
+}
+
+.descripcion{
+    border: 3px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+
+footer{
+    background-color: #ac56a7;
+    text-align: center;
+    font-size:  22px;
+    font-weight: normal;
+    
+}
+
+.caja_login{
+    border: 3px solid black;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px; 
+    width: 80%;           
+    max-width: 600px;     
+    margin: 40px auto;
+}
+
+.cuadro{
+    padding: 30px;
+    width: 80%;       
+    max-width: 500px; 
+    text-align: center;
+}
+
+.cuadro h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.campo{
+   text-align: left;
+    margin-bottom: 20px;
+    width: 100%; 
+}
+
+.campo label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo input{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid black;
+    box-sizing: border-box;
+}
+
+.boton_login{
+    display: block;    
+    margin: 20px auto; 
+    background-color: #ccc;
+    border: 3px solid black;
+    padding: 10px 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 15px;
+    cursor: pointer;
+    
+}
+
+
+@media screen and (max-width: 150px){
+    .caja_uno{
+        text-align: center;
+    }
+
+    .logo{
+        display: block;
+        margin: auto;
+        margin-bottom: 15px;
+    }
+
+    .caja_uno h1{
+        display: block;
+        margin-left: 0;
+        margin-bottom: 15px;
+        font-size: 24px;
+    }
+
+    nav{
+        float: none;
+        margin-top: 10px;
+    }
+
+    nav a{
+        font-size: 18px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .imagen_principal{
+        height: auto;
+    }
+
+    .informacion_empresa{
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .imagen_estudiante{
+        height: auto;
+    }
+
+    .datos_empresa{
+        display: block;
+        width: 100%;
+        min-height: auto;
+        padding-bottom: 20px;
+    }
+
+    .datos_empresa p{
+        font-size: 22px;
+    }
+
+    .imagen_botilleria{
+        width: 100%;
+        height: auto;
+    }
+
+    .caja_galeria{
+        .tarjeta_producto {
+        width: 100%; 
+    }
+    }
+
+    footer{
+        font-size: 20px;
+    }
+}
